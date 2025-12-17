@@ -1,0 +1,404 @@
+.calendar-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.success-banner {
+  background: linear-gradient(135deg, #4a90e2 0%, #357abd 100%);
+  padding: 48px;
+  border-radius: 16px;
+  margin-bottom: 32px;
+  box-shadow: 0 8px 24px rgba(74, 144, 226, 0.3);
+}
+
+.success-content {
+  text-align: center;
+  color: white;
+}
+
+.success-title {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.success-subtitle {
+  font-size: 18px;
+  opacity: 0.95;
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.completion-summary {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  margin-bottom: 32px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.completion-summary h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a2b4d;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.assets-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.asset-card {
+  background: linear-gradient(135deg, #f0f7ff 0%, #e8f2ff 100%);
+  padding: 24px;
+  border-radius: 12px;
+  border: 2px solid #d0e5ff;
+  text-align: center;
+  transition: all 0.3s;
+}
+
+.asset-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(74, 144, 226, 0.2);
+  border-color: #4a90e2;
+}
+
+.asset-icon {
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+
+.asset-card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a2b4d;
+  margin-bottom: 8px;
+}
+
+.asset-card p {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.5;
+}
+
+.calendar-section {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  margin-bottom: 32px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.calendar-header {
+  margin-bottom: 24px;
+}
+
+.calendar-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  margin-bottom: 16px;
+}
+
+.calendar-title-row h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a2b4d;
+}
+
+.calendar-nav-btn {
+  background: white;
+  border: 2px solid #e0e0e0;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.calendar-nav-btn:hover {
+  border-color: #4a90e2;
+  color: #4a90e2;
+}
+
+.calendar-controls {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+
+.view-btn {
+  background: white;
+  border: 2px solid #e0e0e0;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.view-btn:hover {
+  border-color: #4a90e2;
+  color: #4a90e2;
+}
+
+.btn-small {
+  padding: 10px 20px;
+  font-size: 14px;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+  overflow-x: auto;
+}
+
+.calendar-day {
+  background: #f8f9fa;
+  border-radius: 8px;
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+}
+
+.day-header {
+  padding: 16px;
+  background: white;
+  border-radius: 8px 8px 0 0;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.day-header h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1a2b4d;
+  text-align: center;
+}
+
+.day-items {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.calendar-item {
+  background: white;
+  border-radius: 8px;
+  padding: 12px;
+  border-left: 4px solid #4a90e2;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.2s;
+  cursor: pointer;
+}
+
+.calendar-item:hover {
+  transform: translateX(4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.calendar-item.updating {
+  border-left-color: #ff9a3d;
+  background: #fff8f0;
+}
+
+.item-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.item-platforms {
+  display: flex;
+  gap: 6px;
+}
+
+.platform-badge {
+  font-size: 16px;
+}
+
+.type-badge {
+  font-size: 18px;
+}
+
+.item-time {
+  font-size: 12px;
+  color: #666;
+  font-weight: 600;
+}
+
+.item-content h4 {
+  font-size: 13px;
+  color: #333;
+  line-height: 1.4;
+  margin-bottom: 4px;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.item-content p {
+  font-size: 12px;
+  color: #666;
+  line-height: 1.3;
+  margin-top: 4px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.updating-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  background: #ff9a3d;
+  color: white;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 700;
+  margin-top: 8px;
+}
+
+.item-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.item-type {
+  font-size: 12px;
+  font-weight: 600;
+  color: #4a90e2;
+}
+
+.item-time-footer {
+  font-size: 11px;
+  color: #999;
+}
+
+.onboarding-next-steps {
+  margin-bottom: 32px;
+}
+
+.next-steps-card {
+  background: white;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.next-steps-card h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a2b4d;
+  margin-bottom: 8px;
+}
+
+.next-steps-card > p {
+  color: #666;
+  margin-bottom: 24px;
+}
+
+.steps-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.step-item {
+  display: flex;
+  gap: 16px;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border: 2px solid #e0e0e0;
+  transition: all 0.2s;
+}
+
+.step-item:hover {
+  border-color: #4a90e2;
+  background: #f0f7ff;
+}
+
+.step-item.completed {
+  border-color: #4caf50;
+  background: #f1f8f4;
+}
+
+.step-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #4a90e2;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.step-item.completed .step-icon {
+  background: #4caf50;
+}
+
+.step-content {
+  flex: 1;
+}
+
+.step-content h4 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1a2b4d;
+  margin-bottom: 4px;
+}
+
+.step-content p {
+  font-size: 14px;
+  color: #666;
+}
+
+.step-action-btn {
+  background: #4a90e2;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.final-cta {
+  text-align: center;
+  padding: 48px 24px;
+}
+
+.btn-large {
+  padding: 18px 48px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.cta-subtext {
+  margin-top: 16px;
+  color: #666;
+  font-size: 14px;
+}

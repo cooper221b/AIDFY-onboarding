@@ -1,0 +1,158 @@
+.brand-profile-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.brand-profile-card {
+  padding: 40px;
+}
+
+.profile-header h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a2b4d;
+  margin-bottom: 32px;
+}
+
+.profile-section {
+  margin-bottom: 40px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.profile-section:last-of-type {
+  border-bottom: none;
+}
+
+.section-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.section-title h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #333;
+}
+
+.content-block {
+  background: #f8f9fa;
+  padding: 24px;
+  border-radius: 8px;
+  border-left: 4px solid #4a90e2;
+}
+
+.highlight-text {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.positioning-section {
+  margin-top: 24px;
+}
+
+.positioning-section h4 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1a2b4d;
+  margin-bottom: 16px;
+}
+
+.positioning-list {
+  list-style: none;
+  padding: 0;
+}
+
+.positioning-list li {
+  padding: 12px 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #555;
+}
+
+.positioning-list li strong {
+  color: #1a2b4d;
+}
+
+.competitors-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+
+.competitor-category h4 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1a2b4d;
+  margin-bottom: 12px;
+}
+
+.competitor-category ul {
+  list-style: none;
+  padding: 0;
+}
+
+.competitor-category li {
+  padding: 8px 0;
+  font-size: 15px;
+  color: #555;
+  padding-left: 24px;
+  position: relative;
+}
+
+.competitor-category li:before {
+  content: "•";
+  position: absolute;
+  left: 8px;
+  color: #4a90e2;
+  font-weight: bold;
+}
+
+.advantages-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.advantage-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 16px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  transition: all 0.2s;
+}
+
+.advantage-item:hover {
+  background: #f0f7ff;
+  transform: translateX(4px);
+}
+
+.advantage-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: #4a90e2;
+  color: white;
+  border-radius: 50%;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.advantage-content {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #333;
+  flex: 1;
+}
+
+.advantage-content strong {
+  color: #1a2b4d;
+}

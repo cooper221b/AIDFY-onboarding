@@ -1,0 +1,219 @@
+.brand-kit-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.page-title {
+  font-size: 42px;
+  font-weight: 700;
+  color: #1a2b4d;
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.brand-kit-card {
+  padding: 40px;
+}
+
+.brand-section {
+  margin-bottom: 32px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.brand-section:last-of-type {
+  border-bottom: none;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.section-header h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+.edit-btn {
+  background: none;
+  border: none;
+  color: #4a90e2;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.edit-btn:hover {
+  background: #f0f7ff;
+}
+
+.logo-display {
+  background: #fafafa;
+  border: 2px dashed #e0e0e0;
+  border-radius: 8px;
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.logo-container {
+  text-align: center;
+}
+
+.aweber-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+
+.logo-icon-large {
+  width: 48px;
+  height: 48px;
+  background: #4a90e2;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.logo-waves {
+  display: flex;
+  gap: 2px;
+  align-items: center;
+}
+
+.wave {
+  width: 3px;
+  height: 20px;
+  background: white;
+  border-radius: 2px;
+}
+
+.wave:nth-child(1) {
+  height: 12px;
+}
+
+.wave:nth-child(3) {
+  height: 12px;
+}
+
+.logo-text {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1a2b4d;
+}
+
+.logo-variants {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+.variant-btn {
+  padding: 8px 20px;
+  border: 2px solid #e0e0e0;
+  background: white;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.variant-btn.active {
+  background: #4a90e2;
+  color: white;
+  border-color: #4a90e2;
+}
+
+.variant-btn:hover:not(.active) {
+  border-color: #4a90e2;
+  color: #4a90e2;
+}
+
+.color-palette {
+  display: flex;
+  gap: 16px;
+}
+
+.color-swatch {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.2s;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.color-swatch:hover {
+  transform: scale(1.1);
+}
+
+.font-display {
+  display: flex;
+  gap: 32px;
+  align-items: baseline;
+}
+
+.font-name {
+  font-size: 42px;
+  font-weight: 600;
+  color: #1a2b4d;
+}
+
+.font-name.poppins {
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.font-name.heebo {
+  font-family: 'Heebo', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.images-upload {
+  display: flex;
+  gap: 16px;
+}
+
+.upload-box {
+  width: 100%;
+  padding: 48px;
+  border: 2px dashed #d0d0d0;
+  border-radius: 8px;
+  background: #fafafa;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: #666;
+  font-weight: 600;
+}
+
+.upload-box:hover {
+  border-color: #4a90e2;
+  background: #f0f7ff;
+  color: #4a90e2;
+}
+
+.upload-icon {
+  font-size: 32px;
+}
+
+.brand-voice-text {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #555;
+}
